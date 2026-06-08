@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Tech</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Stripe -->
+    <script src="https://js.stripe.com/v3/"></script>
+
+    <!-- Seu JS -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Loja Tech</h1>
+    </header>
+
+    <main class="produtos">
+
+        <div class="card">
+            <img src="img/iPhone 17 Pro Max.avif" alt="Celular">
+
+            <h2>Smartphone</h2>
+            <p>R$ 11.249,00</p>
+
+            <button onclick="comprar('Smartphone', 1124900)">
+                Comprar
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="img/Smartwatch.avif" alt="Relógio">
+
+            <h2>Smartwatch</h2>
+            <p>R$ 5.499,00</p>
+
+            <button onclick="comprar('Smartwatch', 549900)">
+                Comprar
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="img/AirPods Max 2.avif" alt="Fone">
+
+            <h2>Fone Bluetooth</h2>
+            <p>R$ 5.931,00</p>
+
+            <button onclick="comprar('Fone Bluetooth', 593100)">
+                Comprar
+            </button>
+        </div>
+
+    </main>
+
+</body>
+</html>
